@@ -79,6 +79,7 @@
     align-items: center;
 }
 
+/* Navigation Header starts here */
 .navigation-heading{
     font-family: 'Josefin Sans', sans-serif;
     font-size: 3.5rem;
@@ -126,5 +127,72 @@
 .navigation-search-btn:focus{
     outline: none;
 }
+/* Navigation Header ends here */
 
+/*Navigation Links starts here */
+.nav-menu-items{
+    list-style: none;
+    padding: 0; /* to remove default padding of ul */
+    height: 28rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-item{
+    position: relative;
+}
+
+.menu-item-link{
+    color: #fff;
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    letter-spacing: 0.2rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition-property: color;
+    transition-duration: 0.3s;  
+}
+
+.menu-item-link::before{
+    content: '';
+    width: 0;
+    height: 0.1rem;
+    background-color: #deaa86;
+    position: absolute;
+    top: 0.7rem;
+    left: -3.25rem;
+    transition-property: width;
+    transition-duration: 0.3s;
+}
+
+.menu-item-link::after{
+    content: '';
+    width: 0;
+    height: 0.1rem;
+    background-color: #deaa86;
+    position: absolute;
+    top: 0.7rem;
+    right: -3.25rem;
+    transition-property: width;
+    transition-duration: 0.3s;
+}
+
+.menu-item-link:hover{
+    color: #deaa86;
+}
+
+.menu-item-link:hover::before, .menu-item-link:hover::after{
+    width: 2.5rem;
+}
+/* Navigation Links ends here */
+
+.navigation-footer{
+    color: #fff;
+    font-size: 1.5rem;
+    letter-spacing: 0.2rem;
+    margin-bottom: 2rem;
+}
 /* Navigation menu ends here */
