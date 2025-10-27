@@ -8,6 +8,7 @@
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
+    z-index: 10;
 }
 
 /* Menu Icon starts here */
@@ -25,7 +26,7 @@
 
 .line-1, .line-3{
     width: 1.8rem;
-    transition-property: width;
+    transition-property: all;
     transition-duration: 0.3s;
 }
 
@@ -67,7 +68,7 @@
 
 /* Navigation menu starts here */
 .nav-menu{
-    margin-left: 8rem;
+    left: -32rem;
     position: fixed;
     width: 40rem;
     height: 100%;
@@ -77,6 +78,7 @@
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
+    transition: left 0.3s cubic-bezier(1, 0, 0, 1);
 }
 
 /* Navigation Header starts here */
@@ -195,4 +197,25 @@
     letter-spacing: 0.2rem;
     margin-bottom: 2rem;
 }
+
+/* Menu icon click event starts here */
+/* select general sibling to the checkbox */
+.menu-click-action:checked ~ .nav-menu{
+    left: 8rem;
+}
+
+.menu-click-action:checked ~ .sidebar .line-1{
+    transform: rotate(-405deg) translate(-0.5rem, 0.6rem);
+    width: 2.5rem;
+}
+
+.menu-click-action:checked ~ .sidebar .line-2{
+    opacity: 0;
+}
+
+.menu-click-action:checked ~ .sidebar .line-3{
+    transform: rotate(405deg) translate(-0.5rem, -0.6rem);
+    width: 2.5rem;
+}
+/* Menu icon click event ends here */
 /* Navigation menu ends here */
